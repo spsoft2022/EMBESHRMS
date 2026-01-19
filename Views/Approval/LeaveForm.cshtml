@@ -1,0 +1,250 @@
+﻿@{
+    ViewData["Title"] = "Leave Form";
+}
+@using Microsoft.AspNetCore.Http;
+
+<head>
+    <script type="text/javascript" src="~/lib/Support/jquery/Approval/LeaveForm.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
+    <style>
+        .input-with-label {
+            position: relative;
+            display: inline-block;
+        }
+
+        .input-with-label span {
+            position: absolute;
+            top: 50%;
+            left: 10px; 
+            transform: translateY(-50%);
+            color: #6c757d;
+            font-size: 0.9em;
+            pointer-events: none;
+        }
+
+        .input-with-label input {
+            padding-left: 30px!important;  
+        }
+
+        #coffInput {
+            padding-left: 50px !important;  
+        }
+
+        .toast-success {
+            background-color: #28a745 !important;
+            color: #fff !important;
+            border: none;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .toast-error {
+            background-color: #d9534f !important;
+            color: white;
+            top: 35px;
+        }
+
+        .toast-warning {
+            background-color: #d9534f !important;
+            color: white;
+            top: 35px;
+        }
+
+        .balance-box {
+            display: flex;
+            align-items: center; /* Vertical centering */
+            justify-content: center; /* Horizontal centering */
+            padding: 6px 12px;
+            background-color: #f8f9fa;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-weight: 600;
+            width: 100%;
+            height: 30px; /* Ensure consistent height */
+            text-align: center;
+        }
+
+        .leave-table {
+            width: 100%;
+            max-width: 1130px;
+            margin: 0 auto;
+            font-family: Arial, sans-serif;
+            border: 1px solid black; /* Outer border */
+            border-collapse: collapse;
+            table-layout: fixed;
+        }
+
+            .leave-table td,
+            .leave-table th {
+                border: 1px solid black; /* Border for all cells */
+                padding: 8px;
+                text-align: left;
+            }
+
+            .leave-table th {
+                background-color: #f4f4f4;
+                font-weight: bold;
+            }
+
+
+        .dropdown {
+            width: 100%;
+        }
+
+        .form-control {
+            width: 100%;
+        }
+
+        .d-flex .form-control {
+            width: auto;
+        }
+
+        .jqx-input-label {
+            display: none !important;
+        }
+
+        .jqx-datetimeinput-time-picker,
+        .jqx-datetimeinput-popup-content {
+            font-size: 16px !important;
+        }
+
+
+    </style>
+</head>
+
+
+<table class="leave-table" style="width: 100%; max-width: 1130px; margin: 0 auto; font-family: Arial, sans-serif; border: 1px solid black; border-collapse: collapse; table-layout: fixed;>
+    <tbody>
+        <tr>
+            <td colspan="4" style="text-align:center;padding:0;border-bottom:2px solid black;">
+                <div style="display:flex;align-items:center;justify-content:space-between;padding:10px;">
+                    <img src="~/lib/Support/images/Screenshot 2025-01-06 100451.png" alt="Logo" style="height:80px;" />
+                    <div style="text-align:center;flex:1;">
+                        <h4 style="margin:0;"><b>Embedded IT Solutions (India) Private Limited</b></h4>
+                        <p style="margin:4px 0;"><b>SREENAGAR (Vill.), MAHESHWARAM(Mdl.), R.R.Dist.</b></p>
+                        <h5 style="margin:0;"><b>LEAVE REQUEST FORM</b></h5>
+                    </div>
+                    <div id="empImageContainer" style="display:none;margin-right:20px;">
+                        <img id="empImage" src="/images/default-user.png" alt="Photo"
+                             style="width:80px;height:100px;object-fit:cover;border:2px solid #ccc;border-radius:6px;" />
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+        <tr>
+            <td><label>Employee's Code No.</label></td>
+            <td><input type="text" id="employeeCode" class="form-control" /></td>
+            <td><label>Date</label></td>
+            <td><div id="date"></div></td>
+        </tr>
+
+        <tr>
+            <td><label>Name</label></td>
+            <td><span id="name" class="balance-box">-</span></td>
+            <td><label>Type of Leave</label></td>
+            <td><div id="leaveType"></div></td>
+        </tr>
+
+        <tr>
+            <td><label>Designation</label></td>
+            <td><span id="designation" class="balance-box">-</span></td>
+            <td><label>Department</label></td>
+            <td><span id="department" class="balance-box">-</span></td>
+        </tr>
+
+        <!-- FROM / TO DATES + HALF DAY OPTIONS -->
+        <tr>
+            <td><label>From</label></td>
+            <td>
+                <div id="fromdate"></div>
+                <div style="margin-top:8px;display:flex;gap:15px;align-items:center;" id="fromHalfContainer">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="fromHalfDay" />
+                        <label class="form-check-label" for="fromHalfDay">Half Day</label>
+                    </div>
+                    <div id="fromSession"></div>
+                </div>
+            </td>
+
+            <td><label>To</label></td>
+            <td>
+                <div id="todate"></div>
+                <div style="margin-top:8px;display:flex;gap:15px;align-items:center;" id="toHalfContainer">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="toHalfDay" />
+                        <label class="form-check-label" for="toHalfDay">Half Day</label>
+                    </div>
+                    <div id="toSession"></div>
+                </div>
+            </td>
+        </tr>
+
+        <!-- SINGLE SESSION ROW – ONLY FOR SAME DAY -->
+        <tr id="singleSessionRow" style="display:none;">
+            <td><label><strong>Session</strong></label></td>
+            <td colspan="3">
+                <div id="singleSession" style="width:280px;"></div>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>No. of Days Leave</label></td>
+            <td colspan="3">
+                <span id="numDays" class="balance-box" style="font-size:1.1em;font-weight:bold;color:#0066cc;">--</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>Balance Leaves</label></td>
+            <td colspan="3">
+                <div style="display:flex;gap:8px;">
+                    <span id="clBalance" class="balance-box">CL: --</span>
+                    <span id="elBalance" class="balance-box">EL: --</span>
+                    <span id="coffBalance" class="balance-box">C.OFF: --</span>
+                    <span id="slBalance" class="balance-box">SL: --</span>
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>Apply Leaves</label></td>
+            <td colspan="3">
+                <div style="display:flex;gap:8px;">
+                    <div class="input-with-label">
+                        <span>CL:</span>
+                        <input type="number" id="clInput" class="form-control" min="0" step="0.5" />
+                    </div>
+                    <div class="input-with-label">
+                        <span>EL:</span>
+                        <input type="number" id="elInput" class="form-control" min="0" step="0.5" />
+                    </div>
+                    <div class="input-with-label">
+                        <span>C.OFF:</span>
+                        <input type="number" id="coffInput" class="form-control" min="0" step="0.5" />
+                    </div>
+                    <div class="input-with-label">
+                        <span>SL:</span>
+                        <input type="number" id="slInput" class="form-control" min="0" step="0.5" />
+                    </div>
+                </div>
+            </td>
+        </tr>
+
+        <tr>
+            <td><label>Remarks</label></td>
+            <td colspan="3">
+                <textarea id="remarks" rows="3" style="width:90%;padding:10px;font-family:Arial;"></textarea>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="row">
+    <div class="col-12 mt-2 ps-md-5">
+        <input type="button" id="save" value="Save" class="border-0 successBtn me-2" />
+        <input type="button" id="cancel" value="Cancel" class="border-0 warningBtn" />
+    </div>
+</div>

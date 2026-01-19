@@ -1,0 +1,266 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - HRMS</title>
+    <link rel="stylesheet" href="~/lib/Support/jqwidgets/styles/jqx.base.css?version=0.01" />
+    <link rel="stylesheet" href="~/lib/Support/jqwidgets/styles/jqx.light.css?version=0.01" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+    <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="~/lib/Support/css/StyleSheet.css?version=0.03" />
+    <link rel="stylesheet" href="~/lib/Support/css/custom.css" />
+
+    <!-- Toastr CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet" />
+
+    <!-- Toastr JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
+    <script type="text/javascript" src="~/lib/Support/scripts/jquery-3.6.0.min.js"></script>
+
+    <script type="text/javascript" src="~/lib/Support/scripts/jszip.min.js"></script>
+
+    <script type="text/javascript" src="~/lib/Support/jqwidgets/jqx-all.js?version=0.112"></script>
+    <script type="text/javascript" src="~/lib/Support/jqwidgets/jqxexport.js?version=0.3"></script>
+    <script type="text/javascript" src="~/lib/Support/jqwidgets/jqxdraw.js?version=0.08"></script>
+
+
+    <script src="~/lib/jquery/dist/bootstrap.bundle.min.js"></script>
+    <script type="text/javascript" src="~/lib/Support/jquery/Layout.js?version=0.23"></script>
+
+
+
+    <style>
+
+
+        .menu-empty-padding {
+            padding-right: 30px;
+        }
+
+        .menu-with-items {
+            padding-right: 0px;
+        }
+
+        .sideMenuBar .jqx-menu {
+            background-color: #27726b;
+            color: #dee2e6 !important;
+        }
+
+        .jqx-menu-item-top-hover {
+            color: white !important;
+        }
+
+        .jqx-widget-header {
+            color: #dee2e6;
+            background-color: #27726b;
+        }
+
+        .sideMenuBar {
+            background-color: #27726b;
+            color: #dee2e6;
+            font-weight: 700;
+            border-top: 0 !important;
+            border-bottom: 0 !important;
+            border-left: 0 !important;
+            min-height: 86vh;
+            max-height: 86vh;
+        }
+
+
+
+            .sideMenuBar .jqx-menu-ul li {
+                padding-top: 10px;
+                padding-bottom: 10px;
+                margin-top: 1px;
+                font-size: 12px !important;
+                color: white;
+                font-family: "Inter" !important;
+            }
+
+
+            .sideMenuBar .jqx-menu-item-top {
+                margin: 0px;
+            }
+
+
+            .sideMenuBar .jqx-menu-ul li span {
+                color: white;
+            }
+
+
+            .sideMenuBar .jqx-icon-arrow-right {
+                background-image: url(/lib/Support/jqwidgets/styles/images/icon-right.png) !important;
+            }
+
+            .sideMenuBar .jqx-menu-item-arrow-right-selected, .sideMenuBar .jqx-menu-item-top-hover .jqx-icon-arrow-right {
+                background-image: url(/lib/Support/jqwidgets/styles/images/icon-right.png) !important;
+            }
+
+        .user-logo {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            color: #01062e;
+            text-align: center;
+            line-height: 33px;
+            font-size: 16px;
+            display: inline-block;
+            margin-right: 10px;
+            font-family: 'InterExtraBold' !important;
+            border: 1px solid #b1b1b1;
+            background: #e5ecf6;
+        }
+
+        .main-loading {
+            z-index: 2000;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background-color: #4c4c4c;
+            opacity: 0.9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .loader-img {
+            animation: rotation 0.5s infinite linear;
+        }
+
+    </style>
+
+
+</head>
+
+<body style="background:#fff">
+
+    <div id="loader" style="display:none;">
+
+        <div class="main-loading">
+            <img class="loader-img" src="~/lib/Support/images/loader.svg" alt="Loader" />
+        </div>
+    </div>
+
+    <header class="border-0">
+        <div class="container-fluid px-0">
+
+
+
+            <table style="width:100%" class="headerBlock">
+                <tr>
+
+                    <td>
+                        <table style="width: 100%; table-layout: fixed;background:  #eaeaea;border-bottom: 1px solid #dee2e6 !important;">
+                            <tr>
+
+                                <td style="width: 14.7%; background: #fff;">
+                                    <img class="img-fluid px-2" src="~/lib/Support/images/eislogo.svg" />
+
+                                </td>
+                                <td>
+
+
+                                    @*        <span class="lineTitle ms-2"><img class="img-fluid" src="~/lib/Support/images/frame.svg" /> ERP Store </span> *@
+
+                                    <span class="lineSubTitles" style="color:black;"><span class="mainTitle"> HRMS </span> / <span class="ps-1">@ViewData["Title"]</span></span>
+
+                                </td>
+                                <td class="user-info" style="width: 35%; font-size: 16px; " align="right">
+                                    <table>
+                                        <tr>
+                                            <!-- User Logo beside Logout Button -->
+                                            <td style="vertical-align: middle; color:black">
+                                                @{
+                                                    string userLogo = Context.Session.GetString("userLogo");
+                                                    string userNameInitial = string.IsNullOrEmpty(userLogo) ? "U" : userLogo.Split('-')[0];
+                                                    string userLogoColor = string.IsNullOrEmpty(userLogo) ? "#3498db" : userLogo.Split('-')[1];
+                                                }
+
+                                                <!-- Display the User Logo -->
+                                                <div class="user-logo">
+                                                    @userNameInitial
+                                                </div>
+                                            </td>
+                                            <td class="text-end">
+                                                <span class="d-flex">
+                                                    <span id="usernamev" class="roleName" style="color:black !important;">@Context.Session.GetString("name")</span>
+
+                                                    <span id="rolesname" class="roleName" style="color:black !important;">@Context.Session.GetString("roles")</span><span id="stname" class="roleName">@Context.Session.GetString("station")</span>
+                                                </span>
+
+                                                <span id="username" class="userName" style="color:black;">@Context.Session.GetString("uname")</span>
+
+                                            </td>
+
+
+                                            <td>     <input type="button" id="logout" style="border:none;background-color:transparent; color:black" class="logOutBtn" /></td>
+                                        </tr>
+
+                                    </table>
+
+
+
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+            </table>
+        </div>
+    </header>
+
+    <div class="container-fluid p-0">
+        <main role="main">
+            <table style="width: 100%;">
+                <tr>
+                    <td id="t1" style="width: 14.7%; vertical-align: top; padding-left: 0px;border-right: 1px solid #dee2e6 !important;background: #fff;">
+
+
+                        @* <ul class="list-group pt-2">
+                        <li style="color:black ;
+                        padding-left: 10px;
+                        font-size: 14px;" class="pb-0">
+                        Menu
+                        </li>
+
+
+
+                        </ul> *@
+
+                        <div id='jqxWidget'></div>
+                        <div id='Menu' class="sideMenuBar"></div>
+                        <a style="display:none" id="menuh"></a>
+
+                    </td>
+                    <td style="width:85.3%;vertical-align:top">
+                        <main role="main" class="p-3">
+                            @RenderBody()
+                        </main>
+
+                    </td>
+
+                </tr>
+            </table>
+        </main>
+    </div>
+
+    <footer class="footer text-center">
+        <p class="mb-0">Power by <span>SP Software (P) Limited.</span></p>
+    </footer>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+
+</html>
+
+

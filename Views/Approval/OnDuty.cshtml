@@ -1,0 +1,173 @@
+﻿@{
+    ViewData["Title"] = "On Duty Form";
+}
+@using Microsoft.AspNetCore.Http;
+
+<head>
+    <script type="text/javascript" src="~/lib/Support/jquery/Approval/OnDuty.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
+    <style>
+        .toast-success {
+            background-color: #28a745 !important;
+            color: #fff !important;
+            border: none;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .toast-error {
+            background-color: #d9534f !important;
+            color: white;
+            top: 35px;
+        }
+
+        .jqx-input-label {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<table style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif; font-size: 14px; border: 1px solid black; border-collapse: collapse; table-layout: fixed;">
+    <tr>
+        <td colspan="8" style="text-align: center; padding: 0; margin: 0; border-bottom: 1px solid black;">
+            <div>
+                <div style="display: flex; align-items: center;">
+                    <img src="~/lib/Support/images/Screenshot 2025-01-06 100451.png" alt="Company Logo" style="width: 200px; height: auto; margin-left: 20px;" />
+                    <div style="text-align: center; padding-left: 10px;">
+                        <h4 style="margin: 0;"><b>Embedded IT Solutions (India) Private Limited</b></h4>
+                        <h6 style="margin: 0;"><b>SREENAGAR (Vill.), MAHESHWARAM(Mdl.), R.R.Dist.</b></h6>
+                        <h6><b>ON DUTY INFORMATION FORM</b></h6><br />
+                    </div>
+                </div>
+
+                <div colspan="10" class="mb-2 d-flex justify-content-between" style="margin-top: 5px; padding-right: 5px;">
+                    <label for="date" style="margin-left: 850px;">Date: <span class="MandatorySymbol"></span></label>
+                    <input type="date" id="date" autocomplete="off" required style="flex-shrink: 0;" />
+                </div>
+
+
+
+
+
+            </div>
+        </td>
+    </tr>
+    <tr>
+        <!-- Employee ID and Name in two columns -->
+        <td style="border: 1px solid black; padding: 10px; width: 50%;">Employee ID:<span class="MandatorySymbol">*</span></td>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;" colspan="3"><input type="text" id="employeeId" class="form-control" /></td>
+
+        <td style="border: 1px solid black; padding: 10px; width: 50%;">Name of the Employee:<span class="MandatorySymbol">*</span></td>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;" colspan="3">
+            <span id="employeeName" style="display: inline-block; padding: 6px 12px; border: 1px solid #ccc; width: 100%; min-height: 34px;"></span>
+        </td>
+    </tr>
+
+    <tr>
+        <!-- Designation and Department in two columns -->
+        <td style="border: 1px solid black; padding: 10px; width: 50%;">Designation:<span class="MandatorySymbol">*</span></td>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;" colspan="3">
+            <span id="designation" style="display: inline-block; padding: 6px 12px; border: 1px solid #ccc; width: 75%; min-height: 34px;"></span>
+        </td>
+
+        <td style="border: 1px solid black; padding: 10px; width: 50%;">Department:<span class="MandatorySymbol">*</span></td>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;" colspan="3">
+            <span id="department" style="display: inline-block; padding: 6px 12px; border: 1px solid #ccc; width: 75%; min-height: 34px;"></span>
+            </td>
+    </tr>
+
+   
+
+
+   
+
+    <tr>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;">Place of Visit:<span class="MandatorySymbol">*</span></td>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;" colspan="3"><input type="text" id="placeOfVisit" class="form-control" /></td>
+
+        <td style="border: 1px solid black; padding: 10px; width: 50%;">Purpose of Visit:<span class="MandatorySymbol">*</span></td>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;" colspan="3"><input type="text" id="purposeOfVisit" class="form-control" /></td>
+    </tr>
+
+
+
+
+
+
+    
+        <tr>
+            <td rowspan="2" style="border: 1px solid black; padding: 5px;">Timings:</td>
+        <td colspan="3" style="border: 1px solid black; padding: 5px;">In Time<span class="MandatorySymbol">*</span></td>
+        <td colspan="2" style="border: 1px solid black; padding: 5px;">Out Time<span class="MandatorySymbol">*</span></td>
+        <td colspan="2" style="border: 1px solid black; padding: 5px;">No. of Hours<span class="MandatorySymbol">*</span></td>
+        </tr>
+        <tr>
+         
+            <td colspan="3" style="border: 1px solid black; padding: 10px; width: 50%;">
+                <input id="inTime" type="time" />
+            </td>
+        <td colspan="2" style="border: 1px solid black; padding: 10px; width: 50%;">
+            <input id="outTime" type="time" />
+        </td>
+        <td colspan="2" style="border: 1px solid black; padding: 10px;">
+            <span id="noOfHours" style="display: inline-block; padding: 6px 12px; border: 1px solid #ccc; width: 100%; min-height: 34px;"></span>
+        </td>
+
+
+        </tr>
+   
+
+
+    <tr>
+        <td rowspan="2" style="border: 1px solid black; padding: 5px;">Out Station Duty:</td>
+        <td colspan ="3" style="border: 1px solid black; padding: 5px;">From<span class="MandatorySymbol">*</span></td>
+        <td colspan="2" style="border: 1px solid black; padding: 5px;">To<span class="MandatorySymbol">*</span></td>
+        <td colspan="2" style="border: 1px solid black; padding: 5px;">No. of Days<span class="MandatorySymbol">*</span></td>
+    </tr>
+    <tr>
+        <td colspan="3" style="border: 1px solid black; padding: 10px; width: 50%;">
+            <div id="fromDate"></div>
+
+        </td>
+        <td colspan="2" style="border: 1px solid black;  padding: 10px; width: 50%;">
+            <div id="toDate"></div>
+        </td>
+
+      
+
+        <td colspan="2" style="border: 1px solid black;  padding: 10px; width: 50%;">
+            <span id="numDays" style="display: inline-block; padding: 6px 12px; border: 1px solid #ccc; width: 100%; min-height: 34px;"></span>
+        </td>
+    </tr>
+
+
+
+   
+    <tr>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;">Contact No.:<span class="MandatorySymbol">*</span></td>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;" colspan="7"><input type="text" id="contactNo" class="form-control" /></td>
+    </tr>
+
+
+
+    <tr>
+
+        <td style="border: 1px solid black; padding: 10px; width: 50%;">Remarks:<span class="MandatorySymbol">*</span></td>
+        <td style="border: 1px solid black; padding: 10px; width: 50%;" colspan="7"><textarea id="remarks" class="form-control" rows="2"></textarea></td>
+    </tr>
+
+    
+   
+   
+</table>
+
+
+<div class="row">
+    <div class="col-md-12 mt-2 ">
+        <input type="button" id="save" value="Save" class="border-0 successBtn me-2" />
+        <input type="button" id="cancel" value="Cancel" class="border-0 warningBtn" />
+    </div>
+</div>
+
+

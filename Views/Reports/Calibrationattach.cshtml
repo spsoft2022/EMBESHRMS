@@ -1,0 +1,54 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Calibration";
+}
+
+<head>
+
+    <script type="text/javascript" src="~/lib/Support/jquery/Reports/Calibrationattach.js?version=0.9"></script>
+
+</head>
+<table class="mb-2">
+    <tr>
+        <td>
+            <div class="form-group  text-center">
+                <div class="custom-file">
+                    <input style="margin-right: 16px" type="file" name="fileUpload" id="fileUpload">
+
+                    <input type="button" id="Upload" value="UPLOAD" class="successBtn border-0" />
+
+                </div>
+            </div>
+        </td>
+    </tr>
+</table>
+<Table style="width:100%">
+    <tr>
+        <td>
+            <div id="offeruploadgrid"></div>
+        </td>
+    </tr>
+</Table> 
+<table>
+    <tr>
+        <td style="display:none">
+            <span id="calid">@Context.Session.GetString("callid")</span>
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <td style="display:none">
+            <span id="calname">@Context.Session.GetString("callname")</span>
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <td style="display:none">
+            <span id="urlclick"></span>
+        </td>
+    </tr>
+</table>

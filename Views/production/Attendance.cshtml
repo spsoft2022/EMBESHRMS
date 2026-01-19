@@ -1,0 +1,128 @@
+﻿@{
+    ViewData["Title"] = "Attendance Form";
+}
+@using Microsoft.AspNetCore.Http;
+
+<head>
+    <script type="text/javascript" src="~/lib/Support/jquery/production/Attendance.js?version=1.48"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
+</head>
+
+
+<style>
+    .form-container {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .form-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+        .form-row label {
+            width: 80%;
+            font-weight: bold;
+        }
+
+        .form-row input, .form-row span, .form-row div {
+            width: 100%;
+        }
+
+    .form-actions {
+        display: flex;
+        justify-content: flex-start;
+        gap: 1rem;
+    }
+
+    .buttonstyle {
+        padding: 0.5rem 1rem;
+        cursor: pointer;
+    }
+
+
+    .toast-success {
+        background-color: #28a745 !important;
+        color: #fff !important;
+        border: none;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .toast-error {
+        background-color: #d9534f !important;
+        color: white;
+    }
+
+
+ 
+    @@keyframes rotation {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+</style>
+
+<div class="container">
+    <div class="row">
+
+        <div class="col-md-2 mb-3 customDropdownList">
+
+            <label>From Date <span class="MandatorySymbol">*</span></label>
+
+            <div>
+                <input type="date" id="fromdate" autocomplete="off" />
+            </div>
+        </div>
+
+           <div class="col-md-2 mb-3 customDropdownList">
+
+            <label>To Date <span class="MandatorySymbol">*</span></label>
+
+            <div>
+                <input type="date" id="todate" autocomplete="off" />
+            </div>
+        </div>
+
+        <div class="col-md-2 mb-3 customDropdownList">
+            <label for="role">Role</label>
+            <div id="role"></div>
+        </div> 
+        
+        <div class="col-md-2 mb-3 customDropdownList">
+            <label for="shift">Shifts</label>
+            <div id="shift"></div>
+        </div>
+
+        <div class="col-md-2 mb-3 mt-3" style="margin-top:auto" >
+            <input type="button" id="fetch" value="Fetch" class="border-0 successBtn me-2" />
+            </div>
+        <div class="col-md-2 mb-3 mt-3" style="margin-top:auto">
+            <button type="button" class="successBtn border-0 mx-1" id="export" disabled>Export</button>
+        </div>
+    </div>
+
+</div>
+
+<br />
+<div style="width:100%"
+     class="col-md-2 mb-3 customDropdownList">
+    <div id="attendance"></div>
+
+</div>
+
+
+
+
+
+

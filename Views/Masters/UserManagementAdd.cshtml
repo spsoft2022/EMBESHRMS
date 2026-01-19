@@ -1,0 +1,75 @@
+﻿@{
+    ViewData["Title"] = "Add User";
+}
+@using Microsoft.AspNetCore.Http;
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet" />
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+<script type="text/javascript" src="~/lib/Support/jquery/UserManagement/UserManagementAdd.js?version=0.7"></script>
+
+<from id="form">
+
+    <table style="width:50%;table-layout:fixed;">
+        <tr>
+            <td class="pb-1">
+                Name
+            </td>
+            <td class="pb-1">
+                <input type="text" id="name" autocomplete="off" />
+            </td>
+        </tr>
+        <tr>
+            <td class="pb-1">
+                E-Mail Address *
+            </td>
+            <td class="pb-1">
+                <input type="text" id="email" autocomplete="off" />
+            </td>
+
+        </tr>
+        <tr>
+            <td class="pb-1">
+                Emp ID *
+            </td>
+            <td>
+                <input type="text" id="empid" autocomplete="off" />
+            </td>
+        </tr>
+        <tr>
+            <td class="pb-1">
+                Password
+            </td>
+            <td class="pb-1">
+                <input type="password" id="psw" autocomplete="off" />
+            </td>
+        </tr>
+        <tr>
+            <td class="pb-1">
+                Confrim Password
+            </td>
+            <td class="pb-1">
+                <input type="password" id="cpsw" autocomplete="off" />
+            </td>
+        </tr>
+        <tr>
+            <td class="pb-1">Role</td>
+            <td class="pb-1 customDropdownList"><div id="role"></div> </td>
+        </tr>
+
+        <tr>
+            <td class="pb-1">Department</td>
+            <td class="pb-1 customDropdownList"><div id="department"></div> </td>
+        </tr>
+
+        <tr>
+            <td class="pt-2">
+                <input type="button" id="save" value="Save" class="successBtn" />
+                <input type="button" id="cancel" value="Cancel" class="warningBtn border-0" />
+
+            </td>
+
+        </tr>
+
+    </table>
+</from>

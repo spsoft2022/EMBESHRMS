@@ -1,0 +1,129 @@
+﻿@{
+    Layout = null;
+    ViewData["Title"] = "Login";
+}
+<head>
+    <link rel="stylesheet" href="~/lib/Support/jqwidgets/styles/jqx.base.css?version=0.01" />
+    <link rel="stylesheet" href="~/lib/Support/jqwidgets/styles/jqx.light.css?version=0.01" />
+    <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/lib/Support/css/StyleSheet.css?version=0.021" />
+    <link rel="stylesheet" href="~/lib/Support/css/custom.css" />
+    <script type="text/javascript" src="~/lib/Support/scripts/jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="~/lib/Support/scripts/demos.js"></script>
+    <script type="text/javascript" src="~/lib/Support/jqwidgets/jqx-all.js"></script>
+    <script type="text/javascript" src="~/lib/Support/jquery/login.js?verions=1.34"></script>
+
+    <script src="~/lib/jquery/dist/bootstrap.bundle.min.js"></script>
+
+    <style>
+        .mainLogo {
+            height: 62px;
+        }
+
+        .errorMsg {
+            color: #ff0000 !important;
+            font-family: "InterExtraBold" !important;
+        }
+
+        .loginGrid {
+            min-height: 100vh;
+            background-image: url("lib/Support/jqwidgets/styles/images/storebackground.webp") !important;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .loginPanel {
+            background-color: #f0f9ff;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            width: 400px;
+            padding: 20px;
+        }
+
+            .loginPanel h3 {
+                color: #27726b;
+                font-size: 24px;
+                font-family: "InterExtraBold";
+                text-align: center;
+            }
+
+            .loginPanel p {
+                font-weight: 300;
+                font-size: 14px;
+                line-height: 30px;
+                color: #4e4e4e;
+                text-align: center;
+            }
+
+        .loginBtn {
+            background: #27726b !important;
+            color: #ffffff !important;
+            font-family: "InterExtraBold";
+            font-size: 16px;
+            letter-spacing: 1px;
+            padding: 10px;
+        }
+
+        .socialLogin {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+            .socialLogin button {
+                margin: 5px;
+                padding: 8px 16px;
+                font-size: 14px;
+                border-radius: 5px;
+            }
+
+        .footer {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background-color: #27726b;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="loginGrid">
+        <div class="loginPanel">
+            <img class="mainLogo" src="/../lib/Support/images/logo.svg" />
+            <h3><b>Welcome to HRMS</b></h3>
+            <p><span class="fw-bold">Please enter your login details</span></p>
+            <p id="msg" class="errorMsg m-0 text-center"></p>
+            <form>
+                <div class="form-group mb-3">
+                    <label for="empid">Username</label><span class="MandatorySymbol"> *</span>
+                    <input type="text" class="form-control" id="empid" placeholder="Enter your username" />
+                </div>
+                <div class="form-group mb-3">
+                    <label for="auth">Password</label><span class="MandatorySymbol"> *</span>
+                    <input type="password" class="form-control" id="auth" placeholder="Enter your password" />
+                </div>
+
+                <div class="text-center">
+                    <input id="login" type="button" value="Login" class="w-100 btn loginBtn py-2 text-uppercase" />
+                </div>
+            </form>
+
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p class="mb-0 text-white"> <span style="font-weight"></span><span class="text-white"></span></p>
+    </footer>
+</body>
+
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}

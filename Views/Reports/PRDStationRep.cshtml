@@ -1,0 +1,79 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+
+    ViewData["Title"] = "Production Report";
+}
+@using Microsoft.AspNetCore.Http;
+<head>
+    <script type="text/javascript" src="~/lib/Support/jquery/Reports/PRDStationRep.js?version=1.57"></script>
+
+</head>
+<style>
+    .outerBtn {
+        color: black!important;
+    }
+
+</style>
+<table class="mb-2">
+    <tr>
+        <td class="pe-1">
+            Production Number
+        </td>
+        <td class="customDropdownList">
+            <div id="Prodctinnum">
+            </div>
+        </td>
+        <td>
+            <input type="button" id="submit" value="Search" class="successBtn border-0 mx-2" />
+        </td>
+        <Td>
+            <input type="button" id="autoresize1" value="Fit Columns" class="outerBtn me-2" style="color: black;" />
+        </Td>
+
+
+        <Td>
+            <input type="button" id="export" value="Export" class="successBtn border-0" />
+        </Td>
+    </tr>
+
+</table>
+<table style="width:100%;table-layout:fixed">
+    <tr>
+        <td style="width:50%;vertical-align:top" class="pe-2">
+            <div id="smtpogrid"></div>
+        </td>
+        <td style="width:50%;vertical-align:top">
+            <div id="testpogrid"></div>
+        </td>
+    </tr>
+</table>
+<table style="width:100%">
+    <tr>
+        <td style="width:50%;vertical-align:top" class="pe-2">
+            <div id="prodcgrid"></div>
+        </td>
+        <td style="width:50%;vertical-align:top">
+            <div id="testcgrid"></div>
+        </td>
+    </tr>
+
+</table>
+
+<div id="Passpop">
+    <div>PRD Station</div>
+    <div>
+        <input type="button" id="exportt" value="Export" class="successBtn border-0 my-2" />
+        <div id="passgrid"></div>
+    </div>
+</div>
+
+<table class="w-100">
+    <tr>
+        <td>
+            <div id="grid">
+            </div>
+        </td>
+    </tr>
+</table>

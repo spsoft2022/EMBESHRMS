@@ -1,0 +1,41 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    ViewData["Title"] = "Calibration Report";
+}
+
+<head>
+
+    <script type="text/javascript" src="~/lib/Support/jquery/Reports/Calibrationreport.js?version=0.9"></script>
+
+</head>
+
+<Table style="width:100%">
+    <tr>
+        <td>
+            <div id="calibrationreport"></div>
+        </td>
+    </tr>
+</Table>
+<table>
+    <tr>
+        <td style="display:none">
+            <span id="calid">@Context.Session.GetString("callid")</span>
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <td style="display:none">
+            <span id="calname">@Context.Session.GetString("callname")</span>
+        </td>
+    </tr>
+</table>
+<table>
+    <tr>
+        <td style="display:none">
+            <span id="urlclick"></span>
+        </td>
+    </tr>
+</table>

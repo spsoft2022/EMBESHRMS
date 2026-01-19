@@ -1,0 +1,38 @@
+﻿@{
+    ViewData["Title"] = "DashBoard Summary";
+}
+@using Microsoft.AspNetCore.Http;
+
+<head>
+    <script type="text/javascript" src="~/lib/Support/jquery/production/DashboardSummary.js?version=0.01"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+
+</head>
+
+ <div class="container py-3">
+    <h2>Dashboard Summary</h2>
+
+    <div class="row mb-3 align-items-end">
+        <div class="col-auto">
+            <label for="fromDate">From</label>
+            <div id="fromDate"></div>
+        </div>
+
+        <div class="col-auto">
+            <label for="toDate">To</label>
+            <div id="toDate"></div>
+        </div>
+
+        <div class="col-auto">
+            <button id="btnGet" class="btn btn-primary">Get Summary</button>
+            <button id="btnExport" class="btn btn-outline-secondary">Export to Excel</button>
+        </div>
+    </div>
+
+    <div id="gridContainer" style="width:100%;">
+        <div id="summaryGrid"></div>
+    </div>
+</div>
+

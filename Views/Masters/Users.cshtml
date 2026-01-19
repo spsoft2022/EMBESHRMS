@@ -1,0 +1,215 @@
+﻿@{
+
+    ViewData["Title"] = "Users Creation";
+
+
+}
+@using Microsoft.AspNetCore.Http;
+<head>
+    <script type="text/javascript" src="~/lib/Support/jquery/Masters/Users.js"></script>
+</head>
+
+
+<div class="d-flex justify-content-between pb-3">
+    <h6 class="m-0 my-auto pageSubTitle">Users</h6>
+    <a href="@Url.Action("UserManagementAdd", "Masters")" class="btn successBtn">
+        <img class="pe-1" src="/lib/Support/images/add.svg" />
+        <span>Add User</span>
+    </a>
+</div>
+
+
+<table style="table-layout:fixed;width:100%">
+    <tr>
+        <td>
+            <div id="usersgrid"></div>
+        </td>
+    </tr>
+
+</table>
+<div id="useredit">
+    <div>Edit</div>
+    <div>
+        <table style="width:100%;table-layout:fixed;text-align:left;font-size:12px; ">
+
+            <tr>
+
+                <td class="pb-1">Name: <input type="text" id="Name"></td>
+
+
+
+
+                <td class="pb-1">E-Mail Address: <input type="text" id="EMailAddress"></td>
+
+
+                <td class="pb-1"> Emp ID: <input type="text" id="EmpID"></td>
+
+
+                <td class="pb-1">Role: <div id="Role"></div></td>
+
+                <td class="pb-1">Department: <div id="department"></div></td>
+
+                
+
+                <td>
+                    View Access:  <div id="stationname" style="display:none;height:23px;padding-top:4px;">Station: </div>
+                </td>
+
+
+            </tr>
+            <tr>
+                <td colspan="6">
+                    <hr />
+                </td>
+            </tr>
+            <tr>
+
+                <table>
+
+
+                    <tr>
+                        <td>
+                            <div id="MenuAcc"></div>
+                        </td>
+                        <td>
+                            <label class="ms-2">Station:</label>
+                            <div id="station" style="display:none" class="mx-2"></div>
+                        </td>
+
+                        <td style="border:1px solid #ccc">
+                            <div>
+                                <label class="w-100 text-center pb-4"> Change Password</label>
+                                <form id="form" class="mx-2">
+                                    <table>
+                                        <tr>
+                                            <td class="pb-1">
+                                                Password
+                                            </td>
+                                            <td class="pb-1">
+                                                <input type="password" id="psw" autocomplete="off" />
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td class="pb-1 pe-2">
+                                                Confirm Password
+                                            </td>
+                                            <td class="pb-1">
+                                                <input type="password" id="cpsw" autocomplete="off" />
+                                            </td>
+                                        </tr>
+
+                                        <tr>
+                                            <td colspan="2">
+                                                <input type="button" id="updpsw" value="Save" class="mt-3 text-center successBtn" style="display: block;
+    margin: auto;" />
+                                            </td>
+                                            <td>
+                                            </td>
+                                        </tr>
+
+                                    </table>
+                                </form>
+
+                            </div>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="2">
+                            <table class="mt-2">
+                                <tr>
+                                    <td>
+                                        <input type="button" id="save" value="Save" class="me-2 border-0 successBtn" />
+                                    </td>
+                                    <td>
+                                        <input type="button" id="cancel" value="Cancel" class="me-2 outerBtn" />
+                                    </td>
+
+                                    <td>
+                                        <input type="button" id="inactive" value="Inactivate User" class="me-2 outerBtn" />
+                                    </td>
+                                    <td>
+                                        <input type="button" id="active" value="Activate User" class="outerBtn" />
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+                    </tr>
+
+
+
+
+
+                </table>
+
+            </tr>
+
+            <tr>
+                <td>
+                    <hr />
+                </td>
+            </tr>
+
+
+            <tr>
+                <td>
+                </td>
+            </tr>
+
+            <tr>
+                <td>  <input type="button" id="updacc" value="Update Access" style="display:none" /></td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+<div id="popalert" class="allertMsg">
+
+
+
+    <div>
+        Alert
+    </div>
+    <div style="position:relative !important">
+        <table class="w-100 h-100 text-center" style="position:absolute">
+            <tr class="text-center mb-2">
+                <td class="pb-3"> <span id="talert"></span></td>
+            </tr>
+            <tr>
+                <td>
+                    <table>
+                        <tr>
+                            <td><input type="button" id="popalertok" value="OK" style="display:none" /> </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>
+
+
+<div id="popalertn">
+
+    <div>
+        Alert
+    </div>
+    <div>
+        <table>
+            <tr>
+                <td> <span id="talertn"></span></td>
+            </tr>
+            <tr>
+                <td>
+                    <table>
+                        <tr>
+                            <td><input type="button" id="popalertokn" value="OK" /> </td>
+
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </div>
+</div>

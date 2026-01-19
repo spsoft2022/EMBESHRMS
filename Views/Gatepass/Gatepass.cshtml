@@ -1,0 +1,229 @@
+﻿@{
+    ViewData["Title"] = "Gate Pass";
+}
+@using Microsoft.AspNetCore.Http;
+<head>
+    <script type="text/javascript" src="~/lib/Support/jquery/Gatepass/Gatepass.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <style>
+        .toast-success {
+            background-color: #28a745 !important;
+            color: #fff !important;
+            border: none;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .toast-error {
+            background-color: #d9534f !important;
+            color: white;
+            top: 35px;
+        }
+
+        input[type="checkbox"] {
+            display: none;
+        }
+
+        .balance-box {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px 12px;
+            background-color: #f8f9fa;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-weight: 600;
+            width: 100%;
+            height: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<style>
+    .table-container {
+        border: 1px solid #000;
+        max-width: 1130px;
+        margin: 70px auto;
+        padding: 12px;
+        background: #fff;
+        box-sizing: border-box;
+    }
+
+    .header-wrapper {
+        border-bottom: 1px solid #000;
+        padding-bottom: 10px;
+        margin-bottom: 12px;
+    }
+
+    .company-title {
+        text-align: center;
+    }
+
+    .balance-box {
+        display: inline-block;
+        padding: 8px 18px;
+        border: 1px solid #ced4da;
+        border-radius: 6px;
+        min-width: 140px;
+        text-align: center;
+        background: #f8f9fa;
+        font-weight: 600;
+        margin-right: 8px;
+        margin-bottom: 8px;
+        box-sizing: border-box;
+    }
+
+
+    .form-label {
+        font-weight: 600;
+    }
+
+    .table-container {
+        border: 1px solid black;
+        padding: 20px;
+        max-width: 1130px;
+        margin: auto;
+        background: white;
+    }
+
+    .header-wrapper {
+        text-align: center;
+        padding-bottom: 10px;
+        border-bottom: 1px solid black;
+        margin-bottom: 20px;
+    }
+</style>
+
+
+
+<form id="Gatepass" style="width:100%;">
+
+    <div class="table-container">
+
+        <div class="row header-wrapper align-items-center">
+            <div class="col-md-3 text-start">
+                <img src="~/lib/Support/images/Screenshot 2025-01-06 100451.png" alt="Company Logo" style="max-width:180px; width:100%; height:auto;" />
+            </div>
+
+            <div class="col-md-9 company-title">
+                <h4 style="margin:0;"><b>Embedded IT Solutions (India) Private Limited</b></h4>
+                <h6> <div style="margin-top:6px;"><b>SREENAGAR (Vill.), MAHESHWARAM(Mdl.), R.R.Dist.</b></div></h6>
+                <h6> <div style="margin-top:6px;"><strong>Gate Pass</strong></div></h6>
+            </div>
+        </div>
+
+        <div class="row gx-3">
+
+            <div class="col-md-2 mb-3 customDropdownList">
+                <label for="empno">Employee Number <span class="text-danger">*</span></label>
+                <input type="text" id="empno" autocomplete="off" required class="form-control" />
+            </div>
+
+            <div class="col-md-2 mb-3  pe-4">
+                <label for="name">Name    <span class="text-danger">*</span></label><br />
+                <span class="fw-bold" id="name" aria-hidden="true"></span>
+            </div>
+
+
+            <div class="col-md-2 mb-3 pe-4">
+                <label for="desg">Designation <span class="text-danger">*</span></label><br />
+                <span class="fw-bold" id="desg" aria-hidden="true"></span>
+            </div>
+
+            <div class="col-md-2 mb-3 pe-4">
+                <label for="dept">Department <span class="text-danger">*</span></label><br />
+                <span class="fw-bold" id="dept" aria-hidden="true"></span>
+            </div>
+
+            <div class="col-md-2 mb-3 customDropdownList">
+                <label for="shift">Shift <span class="text-danger">*</span></label>
+                <div id="shift" class="" required></div>
+            </div>
+
+            <div class="col-md-2 mb-3 customDropdownList">
+            </div>
+
+            <div class="col-md-2 mb-3 customDropdownList">
+                <label>Date <span class="MandatorySymbol">*</span></label>
+                <div>
+                    <input type="date" id="date" autocomplete="off" required />
+                </div>
+
+            </div>
+
+            <div class="col-md-2 mb-3 customDropdownList">
+                <label for="inTime">InTime <span class="text-danger">*</span></label>
+                <input id="inTime" type="time" autocomplete="off" required class="form-control" />
+            </div>
+
+            <div class="col-md-2 mb-3 customDropdownList">
+                <label for="outTime">OutTime <span class="text-danger">*</span></label>
+                <input id="outTime" type="time" autocomplete="off" required class="form-control" />
+            </div>
+
+            <div class="col-md-2 mb-3 customDropdownList">
+                <label for="purpose">Purpose <span class="text-danger">*</span></label>
+                <div id="purpose"></div>
+            </div>
+
+            <div class="col-md-2 mb-3 customDropdownList">
+                <label for="leaveType">LeaveType <span class="text-danger">*</span></label>
+                <div id="leaveType"></div>
+            </div>
+
+            <div class="col-md-2 mb-3">
+                <label class="d-block">Permission <span class="text-danger">*</span></label>
+
+                <div class="form-check" style="display:none;">
+                    <input class="form-check-input" type="checkbox" name="Permissions" id="perm1" value="First Permission" style="display:none;" />
+                    <label class="form-check-label" for="perm1">2 hours (First)</label>
+                </div>
+
+                <div class="form-check" style="display:none;">
+                    <input class="form-check-input" type="checkbox" name="Permissions" id="perm2" value="Second Permission" style="display:none;" />
+                    <label class="form-check-label" for="perm2">2 hours (Second)</label>
+                </div>
+
+                <div class="form-check mt-1">
+                    <input type="checkbox" id="halfday">
+                    <label class="halfday-label" for="halfday">Half Day</label>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="row mt-3">
+            <div class="col-md-12">
+                <label><b>Balance Leaves</b></label>
+                <div class="d-flex flex-wrap mt-1">
+                    <span id="clBalance" class="balance-box">CL: --</span>
+                    <span id="elBalance" class="balance-box">EL: --</span>
+                    <span id="coffBalance" class="balance-box">C. OFF: --</span>
+                    <span id="slBalance" class="balance-box">SL: --</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-3">
+            <div class="col-md-12">
+                <label for="reason">Reason / Remarks: <span class="text-danger">*</span></label>
+                <textarea id="reason" class="form-control" rows="3"></textarea>
+            </div>
+        </div>
+
+        <div class="row mt-3">
+            <div class="col-md-12 actions text-start">
+                <input type="button" id="save" value="Save" class="border-0 successBtn me-2" />
+                <input type="button" id="cancel" value="Cancel" class="border-0 warningBtn" />
+            </div>
+        </div>
+
+    </div>
+
+</form>
+

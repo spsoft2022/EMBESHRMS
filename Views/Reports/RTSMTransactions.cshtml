@@ -1,0 +1,29 @@
+﻿@{
+
+    ViewData["Title"] = "RTSM Transactions";
+
+
+}
+@using Microsoft.AspNetCore.Http;
+<head>
+    <script type="text/javascript" src="~/lib/Support/jquery/Reports/RTSMTransactions.js"></script>
+</head>
+
+
+
+
+<table style="table-layout:fixed;width:100%">
+    <tr>
+        <td>
+            <div id="rtsmgrid"></div>
+        </td>
+    </tr>
+
+</table>
+
+
+<div class="row">
+    <div class="col-md-12 mt-2 mb-3">
+        <input type="button" value="Export" id='export' class="border-0 successBtn me-1" />
+    </div>
+</div>

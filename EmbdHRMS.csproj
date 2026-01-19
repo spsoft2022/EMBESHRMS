@@ -1,0 +1,286 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+
+		<PackageProjectUrl>http://localhost:60010</PackageProjectUrl>
+		<RepositoryUrl>https://localhost:44316/</RepositoryUrl>
+
+
+
+
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <None Include="wwwroot\lib\Support\css\custom.css" />
+	  <None Include="wwwroot\lib\Support\css\forms.css" />
+	  <None Include="wwwroot\lib\Support\css\StyleSheet.css" />
+	  <None Include="wwwroot\lib\Support\jquery\Login.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqx-all.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqxchart.core.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqxcore.elements.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqxcore.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqxdata.export.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqxdata.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqxdraw.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqxexport.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\jqximport.js" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1025.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1061.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1124.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1160.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1167.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1189.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1190.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1193.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1194.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1201.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1219.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1246.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1249.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1259.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1268.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1273.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1279.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1291.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1296.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1298.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1308.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1338.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1342.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1347.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1351.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1353.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1355.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1362.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1363.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\1426.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\Employeeimg\EMDHR.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\backgroundTop.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\backImage.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_black.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_blackhover.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_blackhover_horizontal.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_blackpressed.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_blackpressed_horizontal.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_black_horizontal.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_blueenergy.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_darkblue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_darkbluehover.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\bg_darkbluepressed.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\blackbackground.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\black_gradient.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_black.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_blue_indeterminate.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_disabled.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_indeterminate_black.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_indeterminate_disabled.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_indeterminate_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_lightblue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_lightblue_indeterminate.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\check_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\close.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\close_black.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\close_blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\close_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\common.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-area-dark.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-area.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-bar-dark.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-bar.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-column-dark.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-column.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-line-dark.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-line.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-pie-dark.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-pie.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-scatter-dark.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\create-scatter.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\crosshair-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\crosshair.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\darkred_gradient.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\drag.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\dragcancel.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\error.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\filter.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\FQC-SAMPLING-PLAN.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\html_editor.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\html_editor_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-calendar-light.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-calendar-metro-light.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-calendar-metro-yellow-light.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-calendar-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-calendar.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-cancel-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-cancel.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-delete-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-delete.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-down-blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-down-transparent.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-down-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-down.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-edit-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-edit.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-first-blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-first-transparent.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-first-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-first.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-info-small.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-last-blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-last-transparent.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-last-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-last.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-left-blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-left-transparent.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-left-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-left.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-menu-minimized-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-menu-minimized.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-menu-small-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-menu-small.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-plus-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-plus.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-recurrence-exception-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-recurrence-exception.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-recurrence-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-recurrence.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-right-blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-right-transparent.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-right-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-right.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-save-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-save.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-showpassword-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-showpassword.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-sort-asc-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-sort-asc.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-sort-desc-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-sort-desc.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-sort-remove-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-sort-remove.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-time-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-time.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-up-blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-up-transparent.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-up-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon-up.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon_collapse.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\icon_expand.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\image.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\info.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\loader-small.gif" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\loader.gif" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\mail.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\master.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-down-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-down.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-first-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-first.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-last-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-last.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-left-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-left.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-right-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-right.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-up-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material-icon-up.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material_check_black.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\material_check_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\menubutton.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-down-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-down.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-first-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-first.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-last-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-last.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-left-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-left.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-right - Copy.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-right-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-right.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-up-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\metro-icon-up.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\multi-arrow.gif" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\office-icon-down.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\office-icon-first.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\office-icon-last.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\office-icon-left.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\office-icon-right.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\office-icon-up.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pin-black.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pin-blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pin-lightblue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pin-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pin-yellow.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pin.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pinned-black.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pinned-blue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pinned-lightblue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pinned-white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pinned-yellow.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pinned.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\plus.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\plus_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\pointer.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\rangebar_classic.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\rangebar_darkblue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\rangebar_shinyblack.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\rangebar_summer.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\red_arrow_down.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\red_arrow_up.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\red_gradient.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\roundbg_check_black.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\roundbg_check_disabled.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\roundbg_check_indeterminate.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\roundbg_check_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\roundbg_classic_hover.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\roundbg_classic_normal.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\roundbg_disabled.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\search.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\search_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\sortasc.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\sortascbutton.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\sortdesc.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\sortdescbutton.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\sortremove.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\star.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\star_disabled.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\star_hover.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\storebackground.webp" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\stripes.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\success.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\tick.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\time.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\track_classic.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\track_darkblue.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\track_shinyblack.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\track_summer.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\warning.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\wp_check_indeterminate_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\images\wp_check_white.png" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\jqx.base.css" />
+	  <None Include="wwwroot\lib\Support\jqwidgets\styles\jqx.light.css" />
+	  <None Include="wwwroot\lib\Support\scripts\demos.js" />
+	  <None Include="wwwroot\lib\Support\scripts\jquery-1.11.1.min.js" />
+	  <None Include="wwwroot\lib\Support\scripts\jquery-3.6.0.min.js" />
+	  <None Include="wwwroot\lib\Support\scripts\jszip.min.js" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="DinkToPdf" Version="1.0.8" />
+		<PackageReference Include="DocumentFormat.OpenXml" Version="3.2.0" />
+		<PackageReference Include="DocumentFormat.OpenXml.Framework" Version="3.2.0" />
+		<PackageReference Include="EPPlus" Version="7.5.3" />
+		<PackageReference Include="LumenWorks.Framework.IO" Version="3.8.0" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore" Version="6.0.36" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="6.0.36" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+		<PackageReference Include="OfficeOpenXml.Core.ExcelPackage" Version="1.0.0" />
+		<PackageReference Include="Spire.PDF" Version="10.11.7" />
+		<PackageReference Include="System.Configuration.ConfigurationManager" Version="9.0.9" />
+	</ItemGroup>
+
+</Project>

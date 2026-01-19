@@ -1,0 +1,649 @@
+﻿@import "forms.css";
+
+@font-face {
+    font-family: "InterLight";
+    src: url("../fonts/Inter-Light.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Inter";
+    src: url("../fonts/Inter-Regular.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "InterSemibold";
+    src: url("../fonts/Inter-SemiBold.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "InterExtraBold";
+    src: url("../fonts/Inter-ExtraBold.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "fontsp";
+    src: url("../fonts/sp_soft.eot?94850400");
+    src: url("../fonts/sp_soft.eot?94850400#iefix") format("embedded-opentype"), url("../fonts/sp_soft.woff?94850400") format("woff"), url("../fonts/sp_soft.ttf?94850400") format("truetype"), url("../fonts/sp_soft.svg?94850400#fontello") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+* {
+    font-family: 'Inter' !important;
+    margin: 0;
+    padding: 0;
+}
+
+.form-control:focus, .btn:focus {
+    box-shadow: unset !important;
+}
+
+/*default page css start*/
+.defaultBackground {
+    background-image: url(../images/Production.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    max-height: 100vh;
+}
+
+.defaultSelection {
+height:30px !important;
+}
+
+.defaultLoginSide {
+    position: absolute;
+    top: 32px;
+    right: 10px;
+}
+
+.divMainLogo {
+    position: absolute;
+    top: 32px;
+}
+
+.embedLogoView {
+    position: absolute;
+    top: 32px;
+    left: 10px;
+}
+
+.liginSubTilte {
+    color: #FFD52B;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.lineTitles {
+    font-size: 12px;
+    color: #ffffff;
+}
+
+
+.mesSubTilte {
+    font-size: 14px;
+    color: #F7F9FB;
+    font-weight: 300;
+}
+
+/*default page css end*/
+
+/*login page*/
+.signIn-bg {
+    background-image: url(../images/login-bg.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+}
+
+.copyrights {
+    background: #eee;
+}
+
+.allertMsg .jqx-window-content {
+    padding: unset !important;
+}
+
+.allertMsgHeight {
+    height: 93% !important;
+}
+
+.lineSelectionGrid {
+    background: #f9f9f9;
+    min-height: calc(100vh - 24px);
+    max-height: calc(100vh - 24px);
+}
+
+.defaultBackground {
+    background-image: url(../images/Production.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /*	background-position: bottom;*/
+    min-height: 100vh;
+    max-height: 100vh;
+}
+
+.lineTitles {
+    font-size: 12px;
+    color: #ffffff;
+}
+
+.defaultHover:hover {
+    border-color: transparent;
+    box-shadow: 0 0 0 2px #ECAA01;
+}
+
+
+.lineDesignation {
+    font-size: 14px;
+    color: #717171 !important;
+}
+
+.lineNoteReq {
+    color: #214B8A;
+    font-size: 12px;
+}
+
+.homeGrid {
+    /* background: #f9f9f9; */
+    min-height: calc(100vh - 24px);
+    max-height: calc(100vh - 24px);
+    background-image: url(../images/DJI_0764.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+}
+
+.spLogo {
+    position: relative;
+    top: 32px;
+}
+
+.welcomeText {
+    font-size: 18px;
+    color: #1C1C1C;
+    font-weight: 800;
+}
+
+.toggleLoginSide {
+    position: absolute;
+    top: 57px;
+    right: 10px;
+}
+
+.defaultLoginSide {
+    position: absolute;
+    top: 32px;
+    right: 10px;
+}
+
+.rememberCheckbox a {
+    font-size: 12px;
+    font-weight: 700;
+    pointer-events: none;
+}
+
+.welcomeSub {
+    font-size: 18px;
+    color: #00923F;
+    font-weight: 800;
+}
+
+.divMainLogo {
+    position: absolute;
+    top: 32px;
+}
+
+.signIn-bg .content {
+    position: relative;
+    top: 12% !important;
+}
+
+.loginDesc {
+    font-size: 12px;
+    color: #4E4E4E !important;
+}
+
+/*.loginFm label {
+    font-size: 12px;
+    font-weight: 700;
+}*/
+
+
+label {
+    color: #4e4e4e;
+    font-size: 12px;
+    line-height: 20px;
+    padding-bottom: 2px;
+}
+
+.reMember {
+    color: #4E4E4E !important;
+}
+
+.homeGrid ::placeholder {
+    font-size: 12px !important;
+    color: #838383 !important;
+}
+
+.loginBtn {
+    background: #00923F !important;
+    color: #f1f1f1 !important;
+    font-size: 12px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+
+/*login end*/
+
+
+
+.successBtn {
+    background: #27726b !important;
+    color: #ffffff !important;
+    width: auto !important;
+    padding: 6px 22px !important;
+    border-radius: 5px !important;
+    height: unset !important;
+    /*  font-size: 12px;
+    min-height: 32px;*/
+    font-size: 12px;
+    min-height: 32px;
+    line-height: 17px;
+}
+
+.warningBtn {
+    background: #ff5722 !important;
+    color: #ffffff !important;
+    width: auto !important;
+    padding: 6px 22px !important;
+    border-radius: 5px !important;
+    height: unset !important;
+    /*font-size: 12px;
+    min-height: 32px;*/
+    font-size: 12px;
+    min-height: 32px;
+    line-height: 17px;
+}
+
+.simulateBtn {
+    background: #ff8c4b !important;
+    color: #ffffff !important;
+    width: auto !important;
+    padding: 6px 22px !important;
+    border-radius: 5px !important;
+    height: unset !important;
+    /*font-size: 12px;
+    min-height: 32px;*/
+    font-size: 12px;
+    min-height: 28px;
+    line-height: 15px;
+}
+
+.outerBtn {
+    background: #efefef !important;
+    color: white !important;
+    width: auto !important;
+    padding: 6px 22px !important;
+    border-radius: 5px !important;
+    height: unset !important;
+    /*font-size: 12px;
+    min-height: 32px;*/
+    border: 1px solid #aaa;
+    font-size: 12px;
+    min-height: 28px;
+    line-height: 15px;
+}
+
+
+.tableFlow .jqx-window-content.jqx-window-content-darkblue.jqx-widget-content.jqx-widget-content-darkblue.jqx-rc-b.jqx-rc-b-darkblue {
+    width: auto !important
+}
+
+.liginSubTilte {
+    color: #FFD52B;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.mesSubTilte {
+    font-size: 14px;
+    color: #F7F9FB;
+    font-weight: 300;
+}
+
+
+.customSideMenu {
+    padding: 4px 8px 4px 8px;
+    color: #555555;
+    font-size: 12px;
+    background-color: #fbfbfb;
+    font-weight: 700;
+    text-decoration: none !important;
+}
+
+.pageSubTitle {
+font-size:18px;
+}
+
+.pageTitle {
+    font-size: 12px;
+    color: forestgreen !important;
+    font-weight: 800;
+}
+
+
+.jqx-widget-content {
+    font-size: 12px !important;
+}
+
+.headerBlock {
+    /* background: #f1f1f1 !important;
+	box-shadow: 0 .125rem .15rem #00000013 !important; */
+}
+
+    .headerBlock h3 {
+        font-size: 14px;
+    }
+
+.logOutBtn {
+    padding: 0px !important;
+}
+
+    .logOutBtn img {
+        padding: 2px !important;
+    }
+
+.customEditIcon {
+    background-image: url('../images/edit.svg') !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+}
+
+.lineTitle {
+    background: #ffffff;
+    padding: 5px;
+    border-radius: 2px;
+    color: forestgreen;
+    font-family: "InterExtraBold" !important;
+    margin-left: 18px !important;
+}
+
+.lineSubTitles {
+    color: #ffffff;
+    padding-left: 1rem !important;
+}
+
+table {
+    font-size: 12px !important;
+    font-family: 'Inter' !important;
+}
+
+.userName {
+    font-size: 10px;
+    /*font-weight: 600;*/
+    color: #ffffff;
+}
+
+.roleName {
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff !important;
+}
+
+.headerLogo {
+    width: 43% !important;
+}
+
+    .headerLogo img {
+        width: 100%;
+    }
+
+
+
+.vendor .jqx-tabs-title-hover-top, .vendor .jqx-tabs-title-selected-top {
+    color: black !important;
+}
+
+
+
+
+
+
+
+
+
+.jqx-menu {
+    /*background-color: transparent; */
+
+    border: 1px solid transparent !important;
+    font-size: 12px !important;
+    font-family: 'Inter';
+}
+
+.jqx-menu-item-top-hover {
+    /* color: #fff !important;*/
+    /*color: #214B8A !important;*/
+    /*background: #f3f3f3 !important;*/
+    /* background: forestgreen !important;*/
+    background: #dee2e6;
+    color: #27726b !important;
+    border: 1px solid transparent !important;
+    font-size: 12px !important;
+    font-family: 'Inter';
+}
+
+    .jqx-menu-item-top-hover:active {
+        /*color: #214B8A;
+        background: #f3f3f3 !important;*/
+        /*   color: #fff !important;
+        background: forestgreen !important;*/
+        background: #dee2e6;
+        color: #27726b !important;
+        border: 1px solid transparent !important;
+        font-size: 12px !important;
+        font-family: 'Inter';
+    }
+
+.jqx-menu-item-top-selected {
+    border: 1px solid transparent !important;
+    /*  color: #214B8A !important;
+    background: #f3f3f3; */
+    /*   color: #fff !important;
+    background: forestgreen !important;*/
+    background: #dee2e6;
+    color: #27726b !important;
+    font-size: 12px !important;
+    font-family: 'Inter';
+}
+
+.sideMenuBar {
+    color: #A4A4A4;
+}
+
+.jqx-menu li, .jqx-menu-dropdown li {
+    text-wrap: nowrap !important;
+}
+
+
+.jqx-menu-popup-light .jqx-popup-light {
+    width: 250px !important;
+    padding: 2px 2px !important;
+    top: 0px;
+}
+
+.jqx-menu-item-light {
+    padding: 4px !important;
+}
+
+/*css form model arrows colour*/
+.jqx-window-header .jqx-icon-arrow-up {
+    background-image: url(/lib/Support/jqwidgets/styles/images/icon-up-white.png)
+}
+
+.jqx-window-header .jqx-icon-arrow-down {
+    background-image: url(/lib/Support/jqwidgets/styles/images/icon-down-white.png)
+}
+
+.jqx-window-header .jqx-icon-close {
+    background-image: url(/lib/Support/jqwidgets/styles/images/close_white.png)
+}
+
+.popupMenuHeight {
+    /* height:unset !important; */
+    /* position: fixed !important; */
+    position: absolute !important;
+    width: 200px !important;
+    padding: 2px 2px !important;
+    top: 53px !important;
+    bottom: 0px !important;
+    background: #ffffff !important;
+    left: 14.7% !important;
+    border: 1px solid #ccc !important;
+    min-height: 87vh !important;
+    max-height: 87vh !important;
+}
+
+    .popupMenuHeight ul {
+        background: unset !important;
+        border: unset;
+        width: 100% !important;
+        left: -2px !important;
+        font-size: 12px;
+    }
+
+        /*form submenu hover*/
+
+        .popupMenuHeight ul .jqx-fill-state-hover {
+            color: #27726b !important;
+            border: transparent !important;
+            background: unset !important;
+            font-weight: 600;
+            font-size: 12px !important;
+        }
+
+
+.popupMenu {
+    /*height: 40vh !important; */
+    /*height: 66vh !important;
+	bottom: 30vh !important;
+	overflow-y: auto !important;
+*/
+    /*	bottom: 30vh !important;
+	overflow-y: auto !important;
+	top: unset !important;*/
+}
+
+    .popupMenu div {
+        overflow-y: auto !important;
+        box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2) !important;
+    }
+/* For scroll */
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+}
+
+
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgb(180, 179, 179);
+}
+
+/* Dropdown */
+
+.customDropdownList .jqx-dropdownlist .jqx-input-label {
+    position: unset !important;
+}
+
+.stationSelection .jqx-icon-arrow-down-light, .stationSelection .jqx-icon-arrow-down-selected-light {
+    background-image: none !important;
+}
+
+.stationSelection .jqx-icon-arrow-down {
+    background-image: url(/lib/Support/jqwidgets/styles/images/icon-down.png) !important;
+}
+
+
+.stationSelection .jqx-icon-arrow-down-light:after {
+    content: unset !important
+}
+
+.stationSelection {
+    background: #efefef;
+    padding: 0px 6px;
+    margin-top:17px;
+}
+
+/*bus layout table*/
+
+.busLayoutGrid table {
+    width: 100%;
+}
+
+.busLayoutGrid table, .busLayoutGrid th, .busLayoutGrid td {
+    border: 1px solid #fff;
+    border-collapse: collapse;
+}
+
+/*bus layout table end*/
+
+.testPoPrintReport td {
+    padding-left: 5px !important;
+}
+
+.testPoPrintReport .removePadding {
+    padding-left: 0px !important;
+}
+
+
+/*arrow image form datepicker*/
+
+.jqx-calendar .jqx-icon-arrow-left {
+    background-image: url(/lib/Support/images/left.svg) !important;
+}
+
+.jqx-calendar .jqx-icon-arrow-right {
+    background-image: url(/lib/Support/images/right.svg) !important;
+}
+
+.lineSubTitles .mainTitle {
+    font-size: 14px !important;
+    font-family: "InterSemibold" !important;
+}
+.lineSubTitles span {
+    font-size: 14px;
+    font-family: "Inter" !important;
+}
+
+
+.uploadExcelForm {
+    background: #F1F1F1;
+}
+
+    .uploadExcelForm label {
+        font-size: 14px !important;
+        color: #1C1C1C !important;
+        font-family: "InterSemibold" !important;
+    }
+
+    .uploadExcelForm input[type="file"] {
+        font-size: 14px !important;
+    }
+
+.footer {
+    color: #1C1C1C66 !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.footer p{
+    color: #1C1C1C66 !important;
+  font-size:14px;
+}
+
+    .footer p span {
+        font-family: "InterExtraBold" !important;
+    }
+
