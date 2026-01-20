@@ -50,6 +50,25 @@ namespace EmbdHRMS.Controllers
 
         }
 
+        [HttpPost]
+        public IActionResult ApproveOnduty(string documentNumbers)
+        {
+            var result = _context.InsertExec
+                .FromSqlInterpolated($"EXEC ApproveOnDuty @DocumentNumbers = {documentNumbers}")
+                .ToList();
+
+            return Ok(result);
+        }
+
+        [HttpPost]
+        public IActionResult ApproveOndutyL2(string documentNumbers)
+        {
+            var result = _context.InsertExec
+                .FromSqlInterpolated($"EXEC ApproveOnDutyL2 @DocumentNumbers = {documentNumbers}")
+                .ToList();
+
+            return Ok(result);
+        }
 
 
         [HttpPost]
@@ -70,6 +89,25 @@ namespace EmbdHRMS.Controllers
                                  .ToList();
 
             return Ok(menudet);
+        }
+        [HttpPost]
+        public IActionResult ApproveLeaveRequests(string documentNumbers)
+        {
+            var result = _context.InsertExec
+                .FromSqlInterpolated($"EXEC ApproveLeaveRequests @DocumentNumbers = {documentNumbers}")
+                .ToList();
+
+            return Ok(result);
+        }
+
+        [HttpPost]
+        public IActionResult ApproveLeaveRequestsL2(string documentNumbers)
+        {
+            var result = _context.InsertExec
+                .FromSqlInterpolated($"EXEC ApproveLeaveRequestsL2 @DocumentNumbers = {documentNumbers}")
+                .ToList();
+
+            return Ok(result);
         }
 
 

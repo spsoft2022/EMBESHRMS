@@ -45,6 +45,7 @@ namespace EmbdHRMS.Data
         public virtual DbSet<DepartmentModel> DepartmentModel { get; set; }
         public virtual DbSet<RoleModel> RoleModel { get; set; }
         public virtual DbSet<getmenu> getmenu { get; set; }
+        public virtual DbSet<dropdownData> dropdownData { get; set; }
 
         public virtual DbSet<UserManagementModel> UserManagementModel { get; set; }
         public virtual DbSet<OndutyExec> OndutyExec { get; set; }

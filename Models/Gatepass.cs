@@ -60,6 +60,15 @@ namespace EmbdHRMS.Models
 
     }
 
+    public class dropdownData
+    {
+        [Key]
+
+        public string? displaymember { get; set; }
+        public string? valmember { get; set; }
+
+
+    }
     public class getmenu
     {
 

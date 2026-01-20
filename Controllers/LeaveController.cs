@@ -22,7 +22,7 @@ public class LeaveController : Controller
         try
         {
             using var con = new SqlConnection(_connectionString);
-            using var cmd = new SqlCommand("InsertEmployeeLeaveRequest", con);
+            using var cmd = new SqlCommand("LeaveRequestInsertion", con);
             cmd.CommandType = CommandType.StoredProcedure;
 
             // === Required Parameters ===

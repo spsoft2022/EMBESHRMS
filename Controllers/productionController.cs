@@ -803,7 +803,7 @@ namespace Inventory.Controllers
             var p2 = new SqlParameter("@ToDate", ToDate);
 
             var result = Context.EmployeeLeaveRequest
-                .FromSqlRaw("EXEC GetEmployeeLeaveRequestsByDate @FromDate, @ToDate", p1, p2)
+                .FromSqlRaw("EXEC LeavesReportByDate @FromDate, @ToDate", p1, p2)
                 .ToList();
 
             return Ok(result);

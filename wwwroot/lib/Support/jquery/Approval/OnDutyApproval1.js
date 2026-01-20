@@ -90,10 +90,11 @@ $(document).ready(function () {
 
         const selectedDocNumbers = selectedRowIndexes
             .map(i => {
-                const rowData = $("#poreq").jqxGrid("getrowdata", rowIndex);
-                return rowData.documentNumber;
+                const rowData = $("#poreq").jqxGrid("getrowdata", i);
+                return rowData?.documentNumber;
             })
-            .filter(x => x);
+            .filter(Boolean);
+
 
         if (selectedDocNumbers.length === 0) {
             toastr.error("No valid Document Numbers found for approval.");
@@ -126,7 +127,8 @@ $(document).ready(function () {
                 Team MES
             `;
 
-                    sendemail("ravinder@embedits.com", bodyh, subjecth);
+                sendemail("ravinder@embedits.com", bodyh, subjecth);
+                    
 
                     setTimeout(function () {
                         window.location = "/Approval/OnDutyApproval1";
